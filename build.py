@@ -95,6 +95,7 @@ def build() -> None:
             t=lambda key, _l=lang: tr(ui[key], _l) if key in ui else key,
             tr=lambda v, _l=lang: tr(v, _l),
             profile=profile, year=date.today().year,
+            has_about=(CONTENT / "about" / "index.md").exists(),
         )
         research = collection("research", lang)
         projects = collection("projects", lang)
@@ -120,6 +121,8 @@ def build() -> None:
         for item in news:
             render("page.html", f"news/{item['slug']}", page=item, section="news")
         render("page.html", "demo", page=read_page(CONTENT / "demo", lang), section="demo")
+        if (CONTENT / "about" / "index.md").exists():
+            render("about.html", "about", page=read_page(CONTENT / "about", lang), section="about")
         render("cv.html", "cv", cv=cv)
         if lang == DEFAULT:
             (DIST / "404.html").write_text(env.get_template("404.html").render(path="404", here="/", alt="/es/"),

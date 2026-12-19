@@ -24,16 +24,6 @@
       <li><strong>{{ tr(f.title) }}</strong>{{ tr(f.text) | md | safe }}</li>
       {% endfor %}
     </ul>
-    {% if profile.polaroid %}{% set pol = profile.polaroid %}
-    <figure class="polaroid">
-      <img src="/img/{{ pol.photo }}" alt="{{ tr(pol.alt) }}" width="780" height="975" loading="lazy">
-      <figcaption>
-        <q>{{ pol.quote }}</q>
-        {% if tr(pol.translation) %}<span class="tr">{{ tr(pol.translation) }}</span>{% endif %}
-        <span class="src">— {{ pol.source | md | safe }}</span>
-      </figcaption>
-    </figure>
-    {% endif %}
   </div>
 </section>
 

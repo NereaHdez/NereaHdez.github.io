@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}{{ page.title }} · {{ profile.name }}{% endblock %}
+{% block main %}
+<article class="page about">
+  <h1>{{ page.title }}</h1>
+  {% if page.summary %}<p class="lead">{{ page.summary }}</p>{% endif %}
+  <div class="about-grid">
+    <div class="about-text">{{ page.html | safe }}</div>
+    <div class="about-side">{% if profile.polaroid %}{% set pol = profile.polaroid %}
+    <figure class="polaroid">
+      <img src="/img/{{ pol.photo }}" alt="{{ tr(pol.alt) }}" width="780" height="975" loading="lazy">
+      <figcaption>
+        <q>{{ pol.quote }}</q>
+        <div class="about-side">{% if tr(pol.translation) %}<span class="tr">{{ tr(pol.translation) }}</span>{% endif %}
+        <span class="src">— {{ pol.source | md | safe }}</span>
+      </figcaption>
+    </figure>
+    {% endif %}</div>
+  </div>
+</article>
+{% endblock %}

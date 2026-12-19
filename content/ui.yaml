@@ -8,6 +8,7 @@ nav.projects: { en: "Projects", es: "Proyectos" }
 nav.publications: { en: "Publications", es: "Publicaciones" }
 nav.news: { en: "News", es: "Noticias" }
 nav.demo: { en: "Demo", es: "Demo" }
+nav.about: { en: "About me", es: "Sobre mí" }
 nav.cv: { en: "CV", es: "CV" }
 lang.switch: { en: "Español", es: "English" }
 

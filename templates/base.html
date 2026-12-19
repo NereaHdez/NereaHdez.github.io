@@ -17,8 +17,8 @@
     <div class="wrap topbar-inner">
       <a class="brand" href="{{ prefix }}/">{{ profile.name }}</a>
       <nav>
-        {% for key, href in [('nav.research','research'),('nav.projects','projects'),('nav.publications','publications'),('nav.news','news'),('nav.demo','demo'),('nav.cv','cv')] %}
-        <a href="{{ prefix }}/{{ href }}/" {% if path.startswith(href) %}class="active"{% endif %}>{{ t(key) }}</a>
+        {% for key, href in [('nav.research','research'),('nav.projects','projects'),('nav.publications','publications'),('nav.news','news'),('nav.demo','demo'),('nav.about','about'),('nav.cv','cv')] %}
+        {% if href != 'about' or has_about %}<a href="{{ prefix }}/{{ href }}/" {% if path.startswith(href) %}class="active"{% endif %}>{{ t(key) }}</a>{% endif %}
         {% endfor %}
         <a class="lang" href="{{ alt }}" hreflang="{{ other }}">{{ t('lang.switch') }}</a>
       </nav>

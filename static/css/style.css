@@ -85,6 +85,13 @@ nav a.lang { border: 1px solid var(--line); margin-left: 6px; }
 
 .intro { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; margin-top: 34px; }
 .intro .bio p:first-child { margin-top: 0; }
+.polaroid { margin: 30px auto 0; max-width: 290px; background: #fff; padding: 12px 12px 16px; border-radius: 4px;
+            transform: rotate(-2deg); box-shadow: 0 14px 30px -16px rgba(58,36,102,.55), 0 0 0 1px var(--line); }
+.polaroid img { display: block; width: 100%; height: auto; border-radius: 2px; }
+.polaroid figcaption { padding: 12px 4px 0; text-align: center; line-height: 1.4; }
+.polaroid q { display: block; font-style: italic; color: var(--hema); font-size: 1.05rem; quotes: "“" "”"; }
+.polaroid .tr { display: block; color: var(--muted, #6b5f73); font-size: .88rem; margin-top: 4px; }
+.polaroid .src { display: block; color: var(--muted, #6b5f73); font-size: .85rem; margin-top: 6px; }
 .facts { list-style: none; padding: 0; margin: 0; }
 .facts li { padding: 10px 0; border-bottom: 1px solid var(--line); }
 .facts li strong { color: var(--hema); display: block; font-size: 1.05rem; }

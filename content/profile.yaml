@@ -44,6 +44,14 @@ bio:
 
     Estoy terminando la tesis (defensa prevista en marzo de 2027) y busco mi siguiente paso en la IA aplicada a la salud.
 
+# A photo with a quote, under the facts on the home page. Remove the block to hide it.
+polaroid:
+  photo: "paddington.jpg"
+  alt: { en: "Me next to a Paddington Bear statue in London", es: "Yo junto a una estatua del oso Paddington en Londres" }
+  quote: "If we're kind and polite, the world will be right."
+  source: "Paddington, *Paddington 2* (2017)"
+  translation: { en: "", es: "Si somos amables y educados, el mundo irá bien." }
+
 facts:
   - title: { en: "Models that show where they look", es: "Modelos que enseñan dónde miran" }
     text:

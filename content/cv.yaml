@@ -37,7 +37,7 @@ sections:
       - title: { en: "Visiting PhD Researcher", es: "Investigadora visitante" }
         org: { en: "ICAR-CNR, AI in Image and Signal Analysis group", es: "ICAR-CNR, grupo de IA en análisis de imagen y señal" }
         place: { en: "Naples, Italy", es: "Nápoles, Italia" }
-        dates: { en: "Sep – Dec 2026", es: "sep – dic 2026" }
+        dates: { en: "Sep – Nov 2026", es: "sep – nov 2026" }
         text:
           en: "LOCUS and its version without manual annotations; error analysis with pathologists of the Fondazione Pascale."
           es: "LOCUS y su versión sin anotaciones manuales; análisis de errores con patólogas de la Fondazione Pascale."

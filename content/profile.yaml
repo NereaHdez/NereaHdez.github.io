@@ -63,8 +63,8 @@ facts:
       es: "Con la unidad provincial de anatomía patológica de Granada, que da servicio a seis hospitales."
   - title: { en: "Research stay in Naples", es: "Estancia en Nápoles" }
     text:
-      en: "Four months at ICAR-CNR with the group that created the BRACS dataset."
-      es: "Cuatro meses en el ICAR-CNR con el grupo que creó el dataset BRACS."
+      en: "Three months at ICAR-CNR with the group that created the BRACS dataset."
+      es: "Tres meses en el ICAR-CNR con el grupo que creó el dataset BRACS."
   - title: { en: "Physics → data science → pathology", es: "Física → ciencia de datos → patología" }
     text:
       en: "BSc in Physics (Complutense, Madrid), MSc in Data Science (Granada, 9.49/10)."

@@ -45,10 +45,10 @@ bio:
     Estoy terminando la tesis (defensa prevista en marzo de 2027) y busco mi siguiente paso en la IA aplicada a la salud.
 
 facts:
-  - title: { en: "On par with a challenge winner", es: "A la altura del ganador de un reto" }
+  - title: { en: "Models that show where they look", es: "Modelos que enseñan dónde miran" }
     text:
-      en: "My model LOCUS matched the winner of the BRIGHT international challenge on its blind test set."
-      es: "Mi modelo LOCUS quedó a la altura del ganador del reto internacional BRIGHT en su test ciego."
+      en: "My model LOCUS diagnoses a breast biopsy and points at the lesion and the evidence behind its answer."
+      es: "Mi modelo LOCUS da el diagnóstico de una biopsia de mama y señala la lesión y la evidencia en la que se basa."
   - title: { en: "A collaboration I started", es: "Una colaboración que puse en marcha" }
     text:
       en: "With the provincial pathology unit of Granada, which serves six hospitals."

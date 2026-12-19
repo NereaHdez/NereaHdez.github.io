@@ -1,8 +1,8 @@
 # Every word of the interface, in both languages.
 
 site.description:
-  en: "Nerea Hernández Carpintero - physicist and PhD candidate building AI for digital pathology."
-  es: "Nerea Hernández Carpintero - física y doctoranda que construye IA para patología digital."
+  en: "Nerea Hernández Carpintero - PhD candidate building AI for digital pathology."
+  es: "Nerea Hernández Carpintero - doctoranda que construye IA para patología digital."
 nav.research: { en: "Research", es: "Investigación" }
 nav.projects: { en: "Projects", es: "Proyectos" }
 nav.publications: { en: "Publications", es: "Publicaciones" }

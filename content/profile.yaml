@@ -9,8 +9,8 @@ author_names: ["N. Hernández"]
 photo: "profile.jpg"   # inside static/img/ ; empty = no photo
 
 tagline:
-  en: "Physicist building AI that helps pathologists read tissue."
-  es: "Física. Construyo IA que ayuda a los patólogos a leer el tejido."
+  en: "Almost a doctor, building AI that helps pathologists read tissue."
+  es: "Casi doctora. Construyo IA que ayuda a los patólogos a leer el tejido."
 role:
   en: "PhD candidate in AI for digital pathology"
   es: "Doctoranda en IA para patología digital"

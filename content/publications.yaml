@@ -16,6 +16,11 @@
   status: preparation
   featured: true
 
+- title: "LOCUS-WS: lesion-oriented classification of breast whole-slide images from slide labels alone (working title)"
+  authors: ["N. Hernández", "et al."]
+  venue: "Submission planned for 2027"
+  status: preparation
+
 - title: "HER2-negative breast tumors with high ERBB2 mRNA are luminal and mostly non-amplified: an integrative analysis of three public cohorts"
   authors: ["N. Hernández", "I. Garach", "L.J. Herrera", "O. Valenzuela", "I. Rojas", "F.M. Ortuño"]
   equal: true

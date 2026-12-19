@@ -1,9 +1,11 @@
 ---
-title: "Demo: review a model like a pathologist"
+title: "Demo: validate a model like a pathologist"
 summary: "A public version of VExAI with real breast biopsy slides and the maps of LOCUS. Everything runs in your browser."
 ---
 
-This demo shows how pathologists use [VExAI](../research/vexai/) to review a model. You get eight whole-slide images of breast biopsies from the public BRACS dataset: one for each type of lesion, plus two where the model is wrong. Over each slide you can turn on the maps of [LOCUS](../research/locus/):
+This demo shows how pathologists use [VExAI](../research/vexai/) to review a model. It opens on the **validation questionnaire**: for each case you see the slide with the model's heatmap, as an overlay or side by side, answer three questions about it and, if the map misses the lesion, outline the regions of interest yourself. At the end you can download your answers as CSV and your regions as GeoJSON for QuPath.
+
+ You get eight whole-slide images of breast biopsies from the public BRACS dataset: one for each type of lesion, plus two where the model is wrong. Over each slide you can turn on the maps of [LOCUS](../research/locus/):
 
 - **where** the model looks for a lesion, and
 - **what** evidence it finds there for benign, atypical or malignant tissue.

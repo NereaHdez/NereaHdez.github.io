@@ -1,9 +1,11 @@
 ---
-title: "Demo: revisa un modelo como un patólogo"
+title: "Demo: valida un modelo como un patólogo"
 summary: "Una versión pública de VExAI con láminas reales de biopsias de mama y los mapas de LOCUS. Todo funciona en tu navegador."
 ---
 
-Esta demo enseña cómo usan los patólogos [VExAI](../research/vexai/) para revisar un modelo. Tienes ocho láminas completas de biopsias de mama del dataset público BRACS: una por cada tipo de lesión y dos en las que el modelo se equivoca. Sobre cada lámina puedes encender los mapas de [LOCUS](../research/locus/):
+Esta demo enseña cómo usan los patólogos [VExAI](../research/vexai/) para revisar un modelo. Se abre en el **cuestionario de validación**: en cada caso ves la lámina con el mapa de calor del modelo, superpuesto o en paralelo, respondes a tres preguntas y, si el mapa no encuentra la lesión, dibujas tú las regiones de interés. Al final puedes descargar tus respuestas en CSV y tus regiones en GeoJSON para QuPath.
+
+ Tienes ocho láminas completas de biopsias de mama del dataset público BRACS: una por cada tipo de lesión y dos en las que el modelo se equivoca. Sobre cada lámina puedes encender los mapas de [LOCUS](../research/locus/):
 
 - **dónde** busca el modelo una lesión, y
 - **qué** evidencia encuentra ahí de tejido benigno, atípico o maligno.

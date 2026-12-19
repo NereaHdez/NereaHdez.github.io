@@ -10,7 +10,7 @@ This demo shows how pathologists use [VExAI](../research/vexai/) to review a mod
 
 In **blind review** mode the label, the model's answer and its maps stay hidden until you make your own call on the slide; then everything is revealed. That is how the review sessions with pathologists work, so that nobody is biased by the label.
 
-<p><span class="btn ghost" aria-disabled="true">Demo coming soon</span></p>
+<p><a class="btn" href="https://nereahdez.github.io/vexai-demo/">Open the demo</a></p>
 
 Nothing is uploaded and no model runs here: the maps were computed in advance and the slides are served as image tiles, so it works on any computer.
 

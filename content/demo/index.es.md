@@ -10,7 +10,7 @@ Esta demo enseña cómo usan los patólogos [VExAI](../research/vexai/) para rev
 
 En el modo de **revisión a ciegas**, la etiqueta, la respuesta del modelo y sus mapas permanecen ocultos hasta que das tu propio diagnóstico de la lámina; después se muestra todo. Así funcionan las sesiones de revisión con patólogos, para que nadie se deje llevar por la etiqueta.
 
-<p><span class="btn ghost" aria-disabled="true">Demo disponible próximamente</span></p>
+<p><a class="btn" href="https://nereahdez.github.io/vexai-demo/">Abrir la demo</a></p>
 
 No se sube nada y aquí no se ejecuta ningún modelo: los mapas están calculados de antemano y las láminas se sirven como teselas de imagen, así que funciona en cualquier ordenador.
 

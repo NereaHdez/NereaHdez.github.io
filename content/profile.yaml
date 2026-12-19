@@ -24,7 +24,7 @@ email: "nereahc99@gmail.com"
 
 bio:
   en: |
-    I studied physics, and somewhere between data science and a master's thesis on breast cancer images
+    I was born in Alcalá de Henares (Madrid). I studied physics, and somewhere between data science and a master's thesis on breast cancer images
     I ended up looking at tissue. During my PhD at the University of Granada I have built AI models that
     read whole-slide images of breast biopsies: they classify the lesion, show where it is and let a
     pathologist check why they decided what they decided.
@@ -34,7 +34,7 @@ bio:
 
     I am finishing my thesis (defense planned for March 2027) and looking for my next step in AI for healthcare.
   es: |
-    Estudié física y, entre la ciencia de datos y un TFM sobre imágenes de cáncer de mama, acabé mirando
+    Nací en Alcalá de Henares (Madrid). Estudié física y, entre la ciencia de datos y un TFM sobre imágenes de cáncer de mama, acabé mirando
     tejido. En mi doctorado en la Universidad de Granada he construido modelos de IA que leen láminas
     completas de biopsias de mama: clasifican la lesión, señalan dónde está y permiten al patólogo
     comprobar por qué han decidido lo que han decidido.

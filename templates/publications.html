@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}{{ t('nav.publications') }} · {{ profile.name }}{% endblock %}
+{% block main %}
+<h1>{{ t('nav.publications') }}</h1>
+<p class="lead">{{ t('pubs.intro') | md | safe }}</p>
+{% for group in ['published', 'review', 'preparation'] %}
+{% set items = pubs | selectattr('status', 'equalto', group) | list %}
+{% if items %}
+<h2>{{ t('pubs.group.' ~ group) }}</h2>
+{% for p in items %}{% include "pub.html" %}{% endfor %}
+{% endif %}
+{% endfor %}
+{% endblock %}

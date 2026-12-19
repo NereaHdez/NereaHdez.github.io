@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}{{ t('nav.research') }} · {{ profile.name }}{% endblock %}
+{% block main %}
+<h1>{{ t('nav.research') }}</h1>
+<p class="lead">{{ t('research.intro') }}</p>
+<div class="cards">
+  {% for r in items %}
+  <a class="card" href="{{ prefix }}/research/{{ r.slug }}/">
+    <h3>{{ r.title }}</h3>
+    <p>{{ r.summary }}</p>
+  </a>
+  {% endfor %}
+</div>
+{% endblock %}

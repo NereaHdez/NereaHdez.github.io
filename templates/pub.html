@@ -1,0 +1,9 @@
+<div class="pub">
+  <div class="pub-title">{{ p.title }}</div>
+  <div class="pub-authors">{% for a in p.authors %}{% if a in profile.author_names %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}{% if p.equal %} <span class="muted">({{ t('pubs.equal') }})</span>{% endif %}</div>
+  <div class="pub-venue"><em>{{ p.venue }}</em>{% if p.year %} · {{ p.year }}{% endif %}
+    <span class="status status-{{ p.status }}">{{ t('pubs.status.' ~ p.status) }}</span>
+    {% if p.doi %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}
+    {% if p.arxiv %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>{% endif %}
+  </div>
+</div>

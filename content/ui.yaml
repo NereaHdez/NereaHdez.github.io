@@ -1,0 +1,49 @@
+# Every word of the interface, in both languages.
+
+site.description:
+  en: "Nerea Hernández Carpintero - physicist and PhD candidate building AI for digital pathology."
+  es: "Nerea Hernández Carpintero - física y doctoranda que construye IA para patología digital."
+nav.research: { en: "Research", es: "Investigación" }
+nav.projects: { en: "Projects", es: "Proyectos" }
+nav.publications: { en: "Publications", es: "Publicaciones" }
+nav.news: { en: "News", es: "Noticias" }
+nav.demo: { en: "Demo", es: "Demo" }
+nav.cv: { en: "CV", es: "CV" }
+lang.switch: { en: "Español", es: "English" }
+
+hero.hello: { en: "Hi, I'm", es: "Hola, soy" }
+hero.work: { en: "See my work", es: "Ver mi trabajo" }
+hero.hint: { en: "Move the cursor over the tissue", es: "Pasa el cursor por el tejido" }
+hero.canvas:
+  en: "Drawn tissue in H&E colors; moving the cursor shows the attention of a model patch by patch."
+  es: "Tejido dibujado con colores de H&E; al mover el cursor se ve la atención de un modelo parche a parche."
+
+home.research: { en: "What I work on", es: "En qué trabajo" }
+home.featured: { en: "Selected publications", es: "Publicaciones destacadas" }
+home.allPublications: { en: "All publications", es: "Todas las publicaciones" }
+home.news: { en: "News", es: "Noticias" }
+home.allNews: { en: "All news", es: "Todas las noticias" }
+home.cv: { en: "CV", es: "CV" }
+home.demo: { en: "Try the demo", es: "Probar la demo" }
+
+research.intro:
+  en: "The main lines of my PhD. Each one says what I did, what came out of it and where it is published."
+  es: "Las líneas principales de mi doctorado. Cada una cuenta qué hice, qué salió y dónde está publicado."
+projects.intro:
+  en: "Tools I built along the way, mostly because I needed them and nothing quite did the job."
+  es: "Herramientas que he construido por el camino, casi siempre porque las necesitaba y nada me servía del todo."
+
+pubs.intro:
+  en: "Also on [Google Scholar](https://scholar.google.es/citations?user=vKSiTEQAAAAJ&hl=es) and [ORCID](https://orcid.org/0009-0009-4150-1585)."
+  es: "También en [Google Scholar](https://scholar.google.es/citations?user=vKSiTEQAAAAJ&hl=es) y [ORCID](https://orcid.org/0009-0009-4150-1585)."
+pubs.equal: { en: "equal contribution", es: "contribución igual" }
+pubs.group.published: { en: "Published", es: "Publicadas" }
+pubs.group.review: { en: "Under review", es: "En revisión" }
+pubs.group.preparation: { en: "In preparation", es: "En preparación" }
+pubs.status.published: { en: "published", es: "publicada" }
+pubs.status.review: { en: "under review", es: "en revisión" }
+pubs.status.preparation: { en: "in preparation", es: "en preparación" }
+
+back.research: { en: "All research", es: "Toda la investigación" }
+back.news: { en: "All news", es: "Todas las noticias" }
+cv.download: { en: "Download CV (PDF)", es: "Descargar CV (PDF)" }

@@ -1,0 +1,60 @@
+# status: published | review | preparation.  featured: shown on the home page.
+# DOIs and the arXiv id were checked in Crossref / arXiv on 19-12-2026.
+
+- title: "The atypia dilemma: where attention-based classifiers on pathology foundation models fail on atypical breast lesions"
+  authors: ["N. Hernández", "L.J. Herrera", "C. Ramírez", "O. Valenzuela", "I. Rojas", "F.M. Ortuño"]
+  venue: "Journal of Medical Systems"
+  year: 2026
+  status: review
+  arxiv: "2611.19630"
+  featured: true
+
+- title: "LOCUS: Lesion-Oriented Classification Using Subtype evidence for explainable breast lesion subtyping in whole-slide images"
+  authors: ["N. Hernández", "A.M. Anniciello", "F. Feroce", "G. Scognamiglio", "D. Riccio", "S. Giugliano", "G. Sannino", "M. Frucci", "I. Rojas", "F.M. Ortuño", "N. Brancati"]
+  venue: "Computer Methods and Programs in Biomedicine"
+  year: 2026
+  status: preparation
+  featured: true
+
+- title: "HER2-negative breast tumors with high ERBB2 mRNA are luminal and mostly non-amplified: an integrative analysis of three public cohorts"
+  authors: ["N. Hernández", "I. Garach", "L.J. Herrera", "O. Valenzuela", "I. Rojas", "F.M. Ortuño"]
+  equal: true
+  venue: "Health Information Science and Systems"
+  year: 2026
+  status: review
+
+- title: "Latent space analysis of deep CNN embeddings for 19-class cardiac ECG classification"
+  authors: ["I. Rojas-Valenzuela", "N. Hernández", "I. Garach", "O. Valenzuela"]
+  venue: "Expert Systems with Applications"
+  year: 2026
+  status: review
+
+- title: "Integrated transcriptomic and histological analysis of TP53/CTNNB1 mutations and microvascular invasion in hepatocellular carcinoma"
+  authors: ["I. Garach", "N. Hernández", "L.J. Herrera", "F.M. Ortuño", "I. Rojas"]
+  equal: true
+  venue: "Genes 17(2):190"
+  year: 2026
+  status: published
+  doi: "10.3390/genes17020190"
+
+- title: "Does spatial information improve MIL-based histological image classification? A comparative study"
+  authors: ["N. Hernández", "F.M. Ortuño", "L.J. Herrera", "I. Rojas"]
+  venue: "IWBBIO 2025, Lecture Notes in Computer Science (Springer)"
+  year: 2025
+  status: published
+  doi: "10.1007/978-3-032-08455-2_2"
+
+- title: "Understanding the impact of deep learning model parameters on breast cancer histopathological classification using ANOVA"
+  authors: ["N. Hernández", "F. Carrillo-Perez", "F.M. Ortuño", "I. Rojas", "O. Valenzuela"]
+  venue: "Cancers 17(9):1425"
+  year: 2025
+  status: published
+  doi: "10.3390/cancers17091425"
+  featured: true
+
+- title: "Deep learning-based breast cancer subtype classification from whole-slide images: leveraging the BRACS dataset"
+  authors: ["N. Hernández", "F. Carrillo-Perez", "F.M. Ortuño", "I. Rojas"]
+  venue: "IWBBIO 2024, Lecture Notes in Computer Science (Springer)"
+  year: 2024
+  status: published
+  doi: "10.1007/978-3-031-64636-2_15"

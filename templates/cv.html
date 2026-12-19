@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}{{ t('nav.cv') }} · {{ profile.name }}{% endblock %}
+{% block main %}
+<h1>{{ t('nav.cv') }}</h1>
+<p><a class="btn" href="/files/{{ cv.pdf }}">{{ t('cv.download') }}</a></p>
+
+{% for section in cv.sections %}
+<h2>{{ tr(section.title) }}</h2>
+{% for e in section.entries %}
+<div class="entry">
+  <div class="entry-head">
+    <strong>{{ tr(e.title) }}</strong>
+    <span class="when">{{ tr(e.dates) }}</span>
+  </div>
+  <div class="entry-sub">{{ tr(e.org) }}{% if e.place %} · {{ tr(e.place) }}{% endif %}</div>
+  {% if e.text %}<div class="entry-text">{{ tr(e.text) | md | safe }}</div>{% endif %}
+</div>
+{% endfor %}
+{% endfor %}
+{% endblock %}

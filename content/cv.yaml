@@ -1,0 +1,50 @@
+# The CV page. The PDF lives in static/files/ (web version, without phone number).
+pdf: "Nerea_Hernandez_Carpintero_CV.pdf"
+
+sections:
+  - title: { en: "Education", es: "Formación" }
+    entries:
+      - title: { en: "PhD in Information and Communication Technologies (Bioinformatics track)", es: "Doctorado en Tecnologías de la Información y la Comunicación (línea de Bioinformática)" }
+        org: { en: "University of Granada", es: "Universidad de Granada" }
+        place: "Granada"
+        dates: { en: "Nov 2023 – Mar 2027 (expected)", es: "nov 2023 – mar 2027 (prevista)" }
+      - title: { en: "MSc in Data Science and Computer Engineering", es: "Máster en Ciencia de Datos e Ingeniería de Computadores" }
+        org: { en: "University of Granada", es: "Universidad de Granada" }
+        place: "Granada"
+        dates: { en: "Sep 2022 – Sep 2023", es: "sep 2022 – sep 2023" }
+        text: { en: "GPA 9.49/10 (with honors).", es: "Nota media 9,49/10." }
+      - title: { en: "BSc in Physics", es: "Grado en Física" }
+        org: { en: "Complutense University of Madrid", es: "Universidad Complutense de Madrid" }
+        place: "Madrid"
+        dates: { en: "Sep 2017 – Jul 2021", es: "sep 2017 – jul 2021" }
+
+  - title: { en: "Experience", es: "Experiencia" }
+    entries:
+      - title: { en: "Predoctoral Researcher in Computational Pathology", es: "Investigadora predoctoral en patología computacional" }
+        org: { en: "CITIC, University of Granada", es: "CITIC, Universidad de Granada" }
+        place: "Granada"
+        dates: { en: "Oct 2023 – Present", es: "oct 2023 – actualidad" }
+        text:
+          en: "Explainable models for breast biopsies, a web application for pathologists, and studies of why models fail at new hospitals."
+          es: "Modelos explicables para biopsias de mama, una aplicación web para patólogos y estudios de por qué los modelos fallan en otros hospitales."
+      - title: { en: "Research Collaboration Project PC-BCAI-2025", es: "Proyecto de colaboración PC-BCAI-2025" }
+        org: { en: "Provincial Pathology Unit of Granada and San Cecilio University Clinical Hospital", es: "Unidad Provincial Intercentros de Anatomía Patológica de Granada y Hospital Universitario Clínico San Cecilio" }
+        place: "Granada"
+        dates: { en: "2025 – Present", es: "2025 – actualidad" }
+        text:
+          en: "I started the collaboration and carried out the technical work on the university side: ethics approval, anonymization inside the hospital, models and analysis."
+          es: "Puse en marcha la colaboración e hice el trabajo técnico del lado de la universidad: aprobación ética, anonimización dentro del hospital, modelos y análisis."
+      - title: { en: "Visiting PhD Researcher", es: "Investigadora visitante" }
+        org: { en: "ICAR-CNR, AI in Image and Signal Analysis group", es: "ICAR-CNR, grupo de IA en análisis de imagen y señal" }
+        place: { en: "Naples, Italy", es: "Nápoles, Italia" }
+        dates: { en: "Sep – Dec 2026", es: "sep – dic 2026" }
+        text:
+          en: "LOCUS and its version without manual annotations; error analysis with pathologists of the Fondazione Pascale."
+          es: "LOCUS y su versión sin anotaciones manuales; análisis de errores con patólogas de la Fondazione Pascale."
+      - title: { en: "Data & Analytics Consultant", es: "Consultora de Data & Analytics" }
+        org: "Ernst & Young (EY)"
+        place: "Madrid"
+        dates: { en: "Jan – Sep 2022", es: "ene – sep 2022" }
+        text:
+          en: "Quality assurance for PagoNext (Banco Santander): automated API testing with Postman."
+          es: "Control de calidad para PagoNext (Banco Santander): pruebas automatizadas de APIs con Postman."

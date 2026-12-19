@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}{{ t('nav.projects') }} · {{ profile.name }}{% endblock %}
+{% block main %}
+<h1>{{ t('nav.projects') }}</h1>
+<p class="lead">{{ t('projects.intro') }}</p>
+{% for p in items %}
+<section class="project">
+  <h2>{{ p.title }}</h2>
+  {% if p.tech %}<p class="tech">{{ p.tech }}</p>{% endif %}
+  {{ p.html | safe }}
+</section>
+{% endfor %}
+{% endblock %}

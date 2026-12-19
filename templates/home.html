@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="tissue-hero">
+  <canvas id="tissue" aria-label="{{ t('hero.canvas') }}" role="img"></canvas>
+  <div class="hero-text">
+    {% if profile.photo %}<img class="hero-photo" src="/img/{{ profile.photo }}" alt="{{ profile.name }}" width="120" height="120">{% endif %}
+    <p class="hello">{{ t('hero.hello') }}</p>
+    <h1>{{ profile.name }}</h1>
+    <p class="role">{{ tr(profile.tagline) }}</p>
+    <div class="buttons">
+      <a class="btn" href="{{ prefix }}/research/">{{ t('hero.work') }}</a>
+      <a class="btn ghost" href="{{ prefix }}/demo/">{{ t('home.demo') }}</a>
+      <a class="btn ghost" href="{{ prefix }}/cv/">{{ t('home.cv') }}</a>
+    </div>
+  </div>
+  <span class="hint" id="tissue-hint">{{ t('hero.hint') }}</span>
+</section>
+
+<section class="intro">
+  <div class="bio">{{ tr(profile.bio) | mdblock | safe }}</div>
+  <ul class="facts">
+    {% for f in profile.facts %}
+    <li><strong>{{ tr(f.title) }}</strong>{{ tr(f.text) | md | safe }}</li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section>
+  <h2>{{ t('home.research') }}</h2>
+  <div class="cards">
+    {% for r in research %}
+    <a class="card" href="{{ prefix }}/research/{{ r.slug }}/">
+      <h3>{{ r.title }}</h3>
+      <p>{{ r.summary }}</p>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section>
+  <h2>{{ t('home.featured') }}</h2>
+  {% for p in featured %}{% include "pub.html" %}{% endfor %}
+  <p><a href="{{ prefix }}/publications/">{{ t('home.allPublications') }} →</a></p>
+</section>
+
+<section>
+  <h2>{{ t('home.news') }}</h2>
+  <ul class="newslist">
+    {% for n in news %}
+    <li><span class="date">{{ n.date }}</span> <a href="{{ prefix }}/news/{{ n.slug }}/">{{ n.title }}</a></li>
+    {% endfor %}
+  </ul>
+  <p><a href="{{ prefix }}/news/">{{ t('home.allNews') }} →</a></p>
+</section>
+<script src="/js/tissue.js" defer></script>
+{% endblock %}

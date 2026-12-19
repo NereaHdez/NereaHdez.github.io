@@ -1,0 +1,69 @@
+# Who I am. The header, the home page and the footer read this file.
+# Text can be a plain string (same in both languages) or a pair {en: ..., es: ...}.
+# Inline Markdown works: **bold**, *italic*, [link](https://...).
+
+name: "Nerea Hernández Carpintero"
+initials: "NHC"
+# How my name appears in author lists, so it can be highlighted.
+author_names: ["N. Hernández"]
+photo: "profile.jpg"   # inside static/img/ ; empty = no photo
+
+tagline:
+  en: "Physicist building AI that helps pathologists read tissue."
+  es: "Física. Construyo IA que ayuda a los patólogos a leer el tejido."
+role:
+  en: "PhD candidate in AI for digital pathology"
+  es: "Doctoranda en IA para patología digital"
+affiliation:
+  en: "University of Granada"
+  es: "Universidad de Granada"
+location:
+  en: "Granada, Spain"
+  es: "Granada, España"
+email: "nereahc99@gmail.com"
+
+bio:
+  en: |
+    I studied physics, and somewhere between data science and a master's thesis on breast cancer images
+    I ended up looking at tissue. During my PhD at the University of Granada I have built AI models that
+    read whole-slide images of breast biopsies: they classify the lesion, show where it is and let a
+    pathologist check why they decided what they decided.
+
+    What I enjoy most is taking an idea from the raw slide to something a clinician can use, and then
+    testing it where models usually break: a different hospital, a different scanner, a different stain.
+
+    I am finishing my thesis (defense planned for March 2027) and looking for my next step in AI for healthcare.
+  es: |
+    Estudié física y, entre la ciencia de datos y un TFM sobre imágenes de cáncer de mama, acabé mirando
+    tejido. En mi doctorado en la Universidad de Granada he construido modelos de IA que leen láminas
+    completas de biopsias de mama: clasifican la lesión, señalan dónde está y permiten al patólogo
+    comprobar por qué han decidido lo que han decidido.
+
+    Lo que más disfruto es llevar una idea desde la lámina en bruto hasta algo que un clínico pueda usar,
+    y después ponerla a prueba donde los modelos suelen fallar: otro hospital, otro escáner, otra tinción.
+
+    Estoy terminando la tesis (defensa prevista en marzo de 2027) y busco mi siguiente paso en la IA aplicada a la salud.
+
+facts:
+  - title: { en: "On par with a challenge winner", es: "A la altura del ganador de un reto" }
+    text:
+      en: "My model LOCUS matched the winner of the BRIGHT international challenge on its blind test set."
+      es: "Mi modelo LOCUS quedó a la altura del ganador del reto internacional BRIGHT en su test ciego."
+  - title: { en: "A collaboration I started", es: "Una colaboración que puse en marcha" }
+    text:
+      en: "With the provincial pathology unit of Granada, which serves six hospitals."
+      es: "Con la unidad provincial de anatomía patológica de Granada, que da servicio a seis hospitales."
+  - title: { en: "Research stay in Naples", es: "Estancia en Nápoles" }
+    text:
+      en: "Four months at ICAR-CNR with the group that created the BRACS dataset."
+      es: "Cuatro meses en el ICAR-CNR con el grupo que creó el dataset BRACS."
+  - title: { en: "Physics → data science → pathology", es: "Física → ciencia de datos → patología" }
+    text:
+      en: "BSc in Physics (Complutense, Madrid), MSc in Data Science (Granada, 9.49/10)."
+      es: "Grado en Física (Complutense, Madrid), máster en Ciencia de Datos (Granada, 9,49/10)."
+
+links:
+  - { network: "LinkedIn", href: "https://www.linkedin.com/in/nerea-hernandez-carpintero/" }
+  - { network: "GitHub", href: "https://github.com/NereaHdez" }
+  - { network: "Google Scholar", href: "https://scholar.google.es/citations?user=vKSiTEQAAAAJ&hl=es" }
+  - { network: "ORCID", href: "https://orcid.org/0009-0009-4150-1585" }

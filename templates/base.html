@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ profile.name }}{% endblock %}</title>
+  <meta name="description" content="{{ t('site.description') }}">
+  <link rel="alternate" hreflang="{{ other }}" href="{{ alt }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="{{ prefix }}/">{{ profile.name }}</a>
+      <nav>
+        {% for key, href in [('nav.research','research'),('nav.projects','projects'),('nav.publications','publications'),('nav.news','news'),('nav.demo','demo'),('nav.cv','cv')] %}
+        <a href="{{ prefix }}/{{ href }}/" {% if path.startswith(href) %}class="active"{% endif %}>{{ t(key) }}</a>
+        {% endfor %}
+        <a class="lang" href="{{ alt }}" hreflang="{{ other }}">{{ t('lang.switch') }}</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    {% block main %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      © {{ year }} {{ profile.name }} · {{ tr(profile.location) }} ·
+      <a href="mailto:{{ profile.email }}">{{ profile.email }}</a>
+      {% for l in profile.links %} · <a href="{{ l.href }}">{{ l.network }}</a>{% endfor %}
+    </div>
+  </footer>
+</body>
+</html>
